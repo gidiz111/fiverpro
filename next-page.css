@@ -1,0 +1,95 @@
+   
+   *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   }
+   
+   .section1{
+    margin-top: 50px;
+    display: flex;
+    width: 100%;
+    padding: 3rem 2rem;
+    background-color: rgb(0,57,18);
+    
+   }
+    @media(max-width:1000px){
+          .btn10{
+              display: none;
+          }
+    }
+   @media(max-width:900px){
+      .rigo{
+        display: none;
+      }
+   }
+   .border1{
+    margin-top: 50px;
+       border: thin solid rgb(0,57,18);
+       width: 50%;
+       /* height: 500px; */
+       /* margin-top: 50px; */
+       color: white;
+        padding-left: 50px;
+        padding-top: 50px;
+        /* position: relative; */
+   }
+   
+   .pics1{ 
+    width: 50%;
+   } 
+   .pics1 img{
+    width: 100%;
+    padding-left: 0px;
+    /* margin-top: -290px; */
+   }
+   @media(max-width: 700px){
+        .section1{
+            flex-direction: column;
+        }
+        .border1{
+            width: 100%;
+        }
+        .pics1{
+            width: 100%;
+        }
+   }
+      .words1{
+        padding-left: 40%;
+        padding-top: 5%;
+      }
+      .pics-parent{
+        padding-top: 5%;
+         display: flex;
+         gap: 80px;
+         padding-left: 8%;
+      }
+     
+      @media(max-width: 700px){
+        .pics-parent{
+            flex-direction: column;
+        }
+
+
+   }
+   @media(max-width: 700px){
+    .pics-parent2{
+        flex-direction: column;
+    }
+    
+
+}
+     .pics-parent2{
+           padding-top: 5%;
+         display: flex;
+         gap: 80px;
+         padding-left: 10%;
+     }
+
+         .section2{
+             border: thin solid rgb(0,57,18);
+             width: 100%;
+             height: 300px;
+             background-color: rgb(0,57,18);
+             margin-top: 10%;
+         }
